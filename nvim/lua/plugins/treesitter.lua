@@ -17,6 +17,7 @@ return {
       "markdown",
       "python",
       "regex",
+      "rust",
       "toml",
       "typescript",
       "yaml",

@@ -13,10 +13,11 @@ return {
     },
     opts = {
       ensure_installed = {
-        "gopls",   -- Go
-        "lua_ls",  -- Lua
-        "pyright", -- Python
-        "vtsls",   -- TypeScript / JavaScript
+        "gopls",         -- Go
+        "lua_ls",        -- Lua
+        "pyright",       -- Python
+        "rust_analyzer", -- Rust
+        "vtsls",         -- TypeScript / JavaScript
       },
     },
   },
@@ -27,6 +28,13 @@ return {
         settings = {
           Lua = {
             diagnostics = { globals = { "vim" } },
+          },
+        },
+      }
+      vim.lsp.config["rust_analyzer"] = {
+        settings = {
+          ["rust-analyzer"] = {
+            check = { command = "clippy" }, -- run clippy lints on save
           },
         },
       }
