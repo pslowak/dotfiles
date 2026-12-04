@@ -4,7 +4,14 @@ return {
   lazy = false,
   opts = {
     bigfile = { enabled = true },
-    picker = { enabled = true },
+    picker = {
+      enabled = true,
+      -- show dotfiles by default; the in-picker toggle (alt-h) is taken by AeroSpace
+      sources = {
+        files = { hidden = true },
+        grep = { hidden = true },
+      },
+    },
     explorer = { enabled = true },
   },
   keys = {
