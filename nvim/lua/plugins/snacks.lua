@@ -5,9 +5,11 @@ return {
   opts = {
     bigfile = { enabled = true },
     picker = { enabled = true },
+    explorer = { enabled = true },
   },
   keys = {
     -- quick access
+    { "<leader>e", function() require("snacks").explorer() end, desc = "File explorer" },
     { "<leader><space>", function() require("snacks").picker.files() end, desc = "Find files" },
     { "<leader>,", function() require("snacks").picker.buffers() end, desc = "Switch buffer" },
     { "<leader>/", function() require("snacks").picker.grep() end, desc = "Grep" },
