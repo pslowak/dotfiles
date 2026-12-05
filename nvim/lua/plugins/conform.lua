@@ -13,6 +13,7 @@ return {
   opts = {
     formatters_by_ft = {
       rust = { "rustfmt" },
+      go = { "goimports", "gofmt" },
     },
     -- languages not listed: use the LSP formatter if there is one
     default_format_opts = { lsp_format = "fallback" },
