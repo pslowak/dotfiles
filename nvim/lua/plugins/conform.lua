@@ -15,6 +15,7 @@ return {
       rust = { "rustfmt" },
       go = { "goimports", "gofmt" },
       python = { "ruff_organize_imports", "ruff_format" },
+      lua = { "stylua" },
     },
     -- languages not listed: use the LSP formatter if there is one
     default_format_opts = { lsp_format = "fallback" },
