@@ -11,7 +11,9 @@ return {
     },
   },
   opts = {
-    formatters_by_ft = {},
+    formatters_by_ft = {
+      rust = { "rustfmt" },
+    },
     -- languages not listed: use the LSP formatter if there is one
     default_format_opts = { lsp_format = "fallback" },
     -- only format on save for languages listed above, so LSP-only
